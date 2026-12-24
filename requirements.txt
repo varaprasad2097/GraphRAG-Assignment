@@ -1,0 +1,8 @@
+pymupdf
+docling
+pandas
+pillow
+paddlepaddle
+paddleocr>=3.0
+langchain-core
+langchain-text-splitters
